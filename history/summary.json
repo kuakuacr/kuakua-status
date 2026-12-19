@@ -4,11 +4,11 @@
     "url": "https://kuakua.art",
     "icon": "https://icons.duckduckgo.com/ip3/kuakua.art.ico",
     "slug": "sitio-web",
-    "status": "up",
+    "status": "down",
     "uptime": "97.21%",
-    "uptimeDay": "81.21%",
-    "uptimeWeek": "87.65%",
-    "uptimeMonth": "96.13%",
+    "uptimeDay": "80.86%",
+    "uptimeWeek": "87.60%",
+    "uptimeMonth": "96.12%",
     "uptimeYear": "97.21%",
     "time": 277,
     "timeDay": 805,
@@ -31,7 +31,7 @@
       "2026-12-12": 69,
       "2026-12-13": 380,
       "2026-12-16": 594,
-      "2026-12-19": 271
+      "2026-12-19": 276
     }
   },
   {
@@ -39,7 +39,7 @@
     "url": "https://chat.kuakua.cr",
     "icon": "https://icons.duckduckgo.com/ip3/chat.kuakua.cr.ico",
     "slug": "pedidos-por-whats-app",
-    "status": "up",
+    "status": "down",
     "uptime": "97.27%",
     "uptimeDay": "81.54%",
     "uptimeWeek": "87.80%",
