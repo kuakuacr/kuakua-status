@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/kuakua.art.ico",
     "slug": "sitio-web",
     "status": "down",
-    "uptime": "97.13%",
-    "uptimeDay": "71.43%",
-    "uptimeWeek": "86.26%",
-    "uptimeMonth": "95.81%",
-    "uptimeYear": "97.13%",
+    "uptime": "97.08%",
+    "uptimeDay": "65.73%",
+    "uptimeWeek": "85.44%",
+    "uptimeMonth": "95.62%",
+    "uptimeYear": "97.08%",
     "time": 282,
     "timeDay": 868,
     "timeWeek": 653,
@@ -32,7 +32,7 @@
       "2026-12-13": 380,
       "2026-12-16": 594,
       "2026-12-19": 317,
-      "2026-12-20": 95
+      "2026-12-20": 177
     }
   },
   {
@@ -41,11 +41,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/chat.kuakua.cr.ico",
     "slug": "pedidos-por-whats-app",
     "status": "down",
-    "uptime": "97.20%",
-    "uptimeDay": "72.44%",
-    "uptimeWeek": "86.50%",
-    "uptimeMonth": "95.88%",
-    "uptimeYear": "97.20%",
+    "uptime": "97.15%",
+    "uptimeDay": "66.74%",
+    "uptimeWeek": "85.68%",
+    "uptimeMonth": "95.70%",
+    "uptimeYear": "97.15%",
     "time": 380,
     "timeDay": 421,
     "timeWeek": 378,
@@ -68,7 +68,7 @@
       "2026-12-13": 375,
       "2026-12-16": 589,
       "2026-12-19": 307,
-      "2026-12-20": 90
+      "2026-12-20": 172
     }
   },
   {
