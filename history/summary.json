@@ -4,17 +4,17 @@
     "url": "https://kuakua.art",
     "icon": "https://icons.duckduckgo.com/ip3/kuakua.art.ico",
     "slug": "sitio-web",
-    "status": "down",
-    "uptime": "97.21%",
-    "uptimeDay": "80.86%",
-    "uptimeWeek": "87.60%",
-    "uptimeMonth": "96.12%",
-    "uptimeYear": "97.21%",
-    "time": 277,
-    "timeDay": 805,
-    "timeWeek": 626,
-    "timeMonth": 445,
-    "timeYear": 277,
+    "status": "up",
+    "uptime": "97.13%",
+    "uptimeDay": "71.78%",
+    "uptimeWeek": "86.31%",
+    "uptimeMonth": "95.82%",
+    "uptimeYear": "97.13%",
+    "time": 282,
+    "timeDay": 825,
+    "timeWeek": 653,
+    "timeMonth": 458,
+    "timeYear": 282,
     "dailyMinutesDown": {
       "2026-08-30": 430,
       "2026-09-02": 420,
@@ -31,7 +31,8 @@
       "2026-12-12": 69,
       "2026-12-13": 380,
       "2026-12-16": 594,
-      "2026-12-19": 276
+      "2026-12-19": 317,
+      "2026-12-20": 90
     }
   },
   {
@@ -39,16 +40,16 @@
     "url": "https://chat.kuakua.cr",
     "icon": "https://icons.duckduckgo.com/ip3/chat.kuakua.cr.ico",
     "slug": "pedidos-por-whats-app",
-    "status": "down",
-    "uptime": "97.27%",
-    "uptimeDay": "81.54%",
-    "uptimeWeek": "87.80%",
-    "uptimeMonth": "96.18%",
-    "uptimeYear": "97.27%",
+    "status": "up",
+    "uptime": "97.20%",
+    "uptimeDay": "72.45%",
+    "uptimeWeek": "86.50%",
+    "uptimeMonth": "95.88%",
+    "uptimeYear": "97.20%",
     "time": 380,
-    "timeDay": 397,
-    "timeWeek": 381,
-    "timeMonth": 399,
+    "timeDay": 384,
+    "timeWeek": 378,
+    "timeMonth": 398,
     "timeYear": 380,
     "dailyMinutesDown": {
       "2026-08-30": 421,
@@ -66,7 +67,8 @@
       "2026-12-12": 65,
       "2026-12-13": 375,
       "2026-12-16": 589,
-      "2026-12-19": 266
+      "2026-12-19": 307,
+      "2026-12-20": 90
     }
   },
   {
@@ -81,9 +83,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 345,
-    "timeDay": 244,
-    "timeWeek": 381,
-    "timeMonth": 389,
+    "timeDay": 301,
+    "timeWeek": 378,
+    "timeMonth": 388,
     "timeYear": 345,
     "dailyMinutesDown": {}
   },
@@ -98,11 +100,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 347,
-    "timeDay": 361,
-    "timeWeek": 334,
+    "time": 348,
+    "timeDay": 382,
+    "timeWeek": 343,
     "timeMonth": 388,
-    "timeYear": 347,
+    "timeYear": 348,
     "dailyMinutesDown": {
       "2026-08-28": 1
     }
